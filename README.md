@@ -94,14 +94,6 @@ profiles within a single interface.
 | RAM | 4 GB |
 | Version | 1.0 |
 
-## Important Information
-
-ELYSIUM is an independent project and is not affiliated
-with ROB RUN or its developers.
-
-Compatibility and software safety have not been
-independently verified.
-
 ---
 
 <details>
