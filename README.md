@@ -115,6 +115,6 @@ configuration, windows, windows-10, windows-11
 
 <sub>ROB RUN · WINDOWS · ESP · MOVEMENT</sub>
 
-<sub>Last documentation refresh: 31 December 2026</sub>
+<sub>Last documentation refresh: 01 January 2027</sub>
 
 </div>
